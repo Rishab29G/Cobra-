@@ -4,3 +4,6 @@ print(a+b)
 
 t = type(a)
 print(t)
+
+z = float(31)
+print(z)
