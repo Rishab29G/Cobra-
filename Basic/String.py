@@ -3,6 +3,8 @@
 w = 'Rishabh Ghuwalewala'
 print(w.lower())
 print(w) # Here, the value of string `w` never changes, even if we have applied any function on it. 
+w[4] = 'i'
+print(w[4])
 
 
 a = 'Ram' # Single quoted string
