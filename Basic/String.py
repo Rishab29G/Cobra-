@@ -1,3 +1,10 @@
+# String is immutable(original string never changes by any applied function or what so ever) in nature. 
+
+w = 'Rishabh Ghuwalewala'
+print(w.lower())
+print(w) # Here, the value of string `w` never changes, even if we have applied any function on it. 
+
+
 a = 'Ram' # Single quoted string
 b = "Radhe" # Double quoted string
 c = '''Sita
