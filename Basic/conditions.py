@@ -45,3 +45,16 @@ if((total_precentage*100)/450 >= 40 and (sub1*100)/150 >= 33 and (sub2*100)/150 
 else : print("You have failed ")
 '''
 
+# Problem 3
+
+a = "make a lot of money"
+b = "subscribe now"
+c = "buy now"
+d = "click this"
+
+message = input(" Enter your message: ").lower()
+
+if((a in message) or (b in message) or (c in message) or (d in message)) : 
+   print("It's a scam")
+
+else : print("It is not a scam. ")
