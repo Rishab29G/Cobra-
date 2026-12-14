@@ -46,7 +46,7 @@ else : print("You have failed ")
 '''
 
 # Problem 3
-
+'''
 a = "make a lot of money"
 b = "subscribe now"
 c = "buy now"
@@ -58,3 +58,10 @@ if((a in message) or (b in message) or (c in message) or (d in message)) :
    print("It's a scam")
 
 else : print("It is not a scam. ")
+'''
+
+#Problem 4
+
+a = input("Enter your message: ")
+if (len(a) < 10): print("Their shoud be 10 characters minimum")
+else : print("Valid password")
