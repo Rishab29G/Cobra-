@@ -68,7 +68,7 @@ else : print("Valid password")
 '''
 
 # Problem 5
-
+'''
 xyz = ['Apple', '79', '84', 'Banana']
 
 n = input("Enter the word: ")
@@ -76,3 +76,14 @@ n = input("Enter the word: ")
 if(n in xyz) : print("The word is in the list")
 
 else : print("The word is not in the list")
+'''
+
+# Problem 7
+
+a = "Rishabh"
+
+b = input("Enter the sentence: ")
+
+if(a in b) : print("Rishabh is in the sentence ")
+
+else : print("Rishabh word is not in the string ")
