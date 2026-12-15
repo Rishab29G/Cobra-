@@ -61,7 +61,18 @@ else : print("It is not a scam. ")
 '''
 
 #Problem 4
-
+'''
 a = input("Enter your message: ")
 if (len(a) < 10): print("Their shoud be 10 characters minimum")
 else : print("Valid password")
+'''
+
+# Problem 5
+
+xyz = ['Apple', '79', '84', 'Banana']
+
+n = input("Enter the word: ")
+
+if(n in xyz) : print("The word is in the list")
+
+else : print("The word is not in the list")
