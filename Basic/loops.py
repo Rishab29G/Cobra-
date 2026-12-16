@@ -33,6 +33,16 @@
 
 # Iterating the string
 
-s = "Rishabh Ghuwalewala"
-for i in s:
+# s = "Rishabh Ghuwalewala"
+# for i in s:
+#     print(i)
+
+
+# for loop with list 
+
+li = [1, 23, 'Ram', 'Radhe', 56.904, True]
+
+for i in li:
     print(i)
+else:
+    print("Khatam hai bro, khatam") # This is printed when the loop is exhausts
