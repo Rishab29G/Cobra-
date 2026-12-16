@@ -21,12 +21,12 @@
 # for i in range(5):  # The `range` function in Python is used to generate a sequence of numbers. We can also specify the start, stop, and step size. 
 #     print(i)
 
-for i in range(1, 20, 3):     # range(start, end, step size)
-    print(i)
+# for i in range(1, 20, 3):     # range(start, end, step size)
+#     print(i)
 
 # Print the content of list using for loop
 
-# li = [1, 23, 'Ram', 'Radhe', 56.904, True]
+li = [1, 23, 'Ram', 'Radhe', 56.904, True]
 
-# for i in li:                             # for i in range(0, a):         
-#     print(i)                             #     print(li[i])
+for i in li:                             # for i in range(0, a):         
+     print(i)                             #     print(li[i])
