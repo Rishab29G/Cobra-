@@ -26,7 +26,13 @@
 
 # Print the content of list using for loop
 
-li = [1, 23, 'Ram', 'Radhe', 56.904, True]
+# li = [1, 23, 'Ram', 'Radhe', 56.904, True]
 
-for i in li:                             # for i in range(0, a):         
-     print(i)                             #     print(li[i])
+# for i in li:                             # for i in range(0, a):         
+#      print(i)                             #     print(li[i])
+
+# Iterating the string
+
+s = "Rishabh Ghuwalewala"
+for i in s:
+    print(i)
