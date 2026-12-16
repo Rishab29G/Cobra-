@@ -4,6 +4,8 @@
 #List
 xyz = ['apple', 79, "Sita Ram", 45.797, True, False]
 print(xyz[-4])
+a = len(xyz)
+print(a)
 xyz[0] = "Banana" # Because it is mutable. 
 print(xyz) 
 print(xyz[1:4])
