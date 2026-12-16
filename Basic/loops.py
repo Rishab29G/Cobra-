@@ -48,9 +48,17 @@
 #     print("Khatam hai bro, khatam") # This is printed when the loop is exhausts
 
 
-# Break and continue
+# Break 
 
-for i in range(50):
+# for i in range(50):
+#     print(i)
+#     if(i == 9):
+#        break      # 'break' is used to come out of the loop when encountered. It instructs the program to exit the loop
+
+# Contine 
+
+for i in range (6):
+    if(i == 4):
+            continue
     print(i)
-    if(i == 9):
-       break
+    
