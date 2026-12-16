@@ -57,8 +57,17 @@
 
 # Contine 
 
-for i in range (6):
-    if(i == 4):
-            continue
-    print(i)
+# for i in range (6):
+#     if(i == 4):
+#             continue    # Continue is used to stop the current iteration and continue with the next iteration, Basically it skips the iteration  
+#     print(i)
     
+# Pass 
+
+for i in range(100):
+     pass    # It is a null statement in Python. It instructs to do nothing
+
+i = 0
+while(i < 19):
+    print(i)
+    i += 1
