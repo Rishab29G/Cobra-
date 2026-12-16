@@ -1,20 +1,20 @@
 # While loops
 
-i = 1 
+# i = 1 
 
-while(i < 6) : 
-    print(i)
-    i += 1
+# while(i < 6) : 
+#     print(i)
+#     i += 1
 
 # Print the content of list using while loop
 
-# li = [1, 23, 'Ram', 'Radhe', 56.904, True]
-# a = len(li)
-# print(a)
-# i = 0
-# while (i < a ) :
-#     print(li[i])
-#     i += 1
+li = [1, 23, 'Ram', 'Radhe', 56.904, True]
+a = len(li)
+print(a)
+i = 0
+while (i < a ) :
+    print(li[i])
+    i += 1
 
 # For loops
 
