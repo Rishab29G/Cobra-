@@ -40,9 +40,17 @@
 
 # for loop with list 
 
-li = [1, 23, 'Ram', 'Radhe', 56.904, True]
+# li = [1, 23, 'Ram', 'Radhe', 56.904, True]
 
-for i in li:
+# for i in li:
+#     print(i)
+# else:
+#     print("Khatam hai bro, khatam") # This is printed when the loop is exhausts
+
+
+# Break and continue
+
+for i in range(50):
     print(i)
-else:
-    print("Khatam hai bro, khatam") # This is printed when the loop is exhausts
+    if(i == 9):
+       break
