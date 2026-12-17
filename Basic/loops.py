@@ -19,7 +19,7 @@
 # For loops
 
 # for i in range(5):  # The `range` function in Python is used to generate a sequence of numbers. We can also specify the start, stop, and step size. 
-#     print(i)
+#      print(i)
 
 # for i in range(1, 20, 3):     # range(start, end, step size)
 #     print(i)
@@ -119,9 +119,17 @@
 
 # Problem 6
 
-fact = 5
-ans = 1
-for i in range(1, fact+1):
-    ans = ans * i
+# fact = 5
+# ans = 1
+# for i in range(1, fact+1):
+#     ans = ans * i
 
-print(ans)
+# print(ans)
+
+# Probelm 7
+
+n = 3
+for i in range(1, n+1):
+    for j in range(1, i+1):
+        print('*', end='')
+    print()
