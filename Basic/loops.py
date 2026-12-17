@@ -38,7 +38,7 @@
 #     print(i)
 
 
-# for loop with list 
+# for loop with else
 
 # li = [1, 23, 'Ram', 'Radhe', 56.904, True]
 
@@ -89,8 +89,18 @@
 
 # Problem 3
 
-a = 10
-i = 1
-while (i <= 10) :
-    print(f"{a} x {i} = {a*i}")
-    i += 1
+# a = 10
+# i = 1
+# while (i <= 10) :
+#     print(f"{a} x {i} = {a*i}")
+#     i += 1
+
+# Problem 4
+
+# n = 19
+
+# for i in range(2, n):
+#     if(n%i == 0):
+#         print("Number is not prime")
+#         break
+# else: print("Number is prime")
