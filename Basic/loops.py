@@ -82,7 +82,15 @@
 
 # Problem 2
 
-l = ["Harry", "Soham", "Sachin", "Rahul"]
+# l = ["Harry", "Soham", "Sachin", "Rahul"]
 
-for i in l:
-    if (i.startswith('S')) : print(f"Hell {i}") 
+# for i in l:
+#     if (i.startswith('S')) : print(f"Hell {i}") 
+
+# Problem 3
+
+a = 10
+i = 1
+while (i <= 10) :
+    print(f"{a} x {i} = {a*i}")
+    i += 1
