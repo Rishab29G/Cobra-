@@ -75,7 +75,14 @@
 
 # Problem 1
 
-a = 10
+# a = 10
 
-for i in range(1,11):
-    print(a*i)
+# for i in range(1,11):
+#     print(a*i)
+
+# Problem 2
+
+l = ["Harry", "Soham", "Sachin", "Rahul"]
+
+for i in l:
+    if (i.startswith('S')) : print(f"Hell {i}") 
