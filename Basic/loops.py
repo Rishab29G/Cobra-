@@ -64,10 +64,18 @@
     
 # Pass 
 
-for i in range(100):
-     pass    # It is a null statement in Python. It instructs to do nothing
+# for i in range(100):
+#      pass    # It is a null statement in Python. It instructs to do nothing
 
-i = 0
-while(i < 19):
-    print(i)
-    i += 1
+# i = 0
+# while(i < 19):
+#     print(i)
+#     i += 1
+
+
+# Problem 1
+
+a = 10
+
+for i in range(1,11):
+    print(a*i)
