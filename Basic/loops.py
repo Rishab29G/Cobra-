@@ -108,10 +108,20 @@
 
 # Problem 5
 
-n = 8
-i = 1
-a = 0
-while(i <= n):
-    a = a + i
-    i += 1
-print(a)
+# n = 8
+# i = 1
+# a = 0
+# while(i <= n):
+#     a = a + i
+#     i += 1
+# print(a)
+
+
+# Problem 6
+
+fact = 5
+ans = 1
+for i in range(1, fact+1):
+    ans = ans * i
+
+print(ans)
