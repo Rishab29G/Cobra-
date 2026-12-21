@@ -8,10 +8,22 @@
 
 #Function 2
 
-def function2(a, b):
-    return (a+b)/2
-c = 5
-d = 5
+# def function2(a, b):
+#     return (a+b)/2
+# c = 5
+# d = 5
 
-total = function2(c,d)
-print(total)
+# total = function2(c,d)
+# print(total)
+
+#Function 3
+
+def avg():
+    a = int(input("Enter you number: "))
+    b = int(input("Enter you number: "))
+    c = int(input("Enter you number: "))
+    d = int(input("Enter you number: "))
+    total = (a+b+c+d)/4
+    return total
+
+print(avg())
