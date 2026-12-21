@@ -40,9 +40,20 @@
 
 # Default value Parimater
 
-def greet(name = "Ram Ram"):
-    gr = "Hello " + name
-    return gr
+# def greet(name = "Ram Ram"):
+#     gr = "Hello " + name
+#     return gr
 
-print(greet())
-print(greet("Rishabh "))
+# print(greet())
+# print(greet("Rishabh "))
+
+
+# Using only one argument as default Parameter
+
+def function2(a, b = 8):
+    return (a+b)/2
+c = 7
+d = 5
+
+total = function2(c)
+print(total)
