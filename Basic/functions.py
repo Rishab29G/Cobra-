@@ -30,9 +30,19 @@
 
 #Function 4
 
-def greet(name):
+# def greet(name):
+#     gr = "Hello " + name
+#     return gr
+
+# a = input("Input name: ")
+# print(greet(a))
+
+
+# Default value Parimater
+
+def greet(name = "Ram Ram"):
     gr = "Hello " + name
     return gr
 
-a = input("Input name: ")
-print(greet(a))
+print(greet())
+print(greet("Rishabh "))
