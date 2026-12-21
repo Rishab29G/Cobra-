@@ -60,12 +60,26 @@
 
 # Using default parameter for first argument and non-default parameter for second argument 
 
-def function2(a = None , b = 0):  
-    if a is None:
-        a = 8
-    return (a+b)/2
-c = 5
-d = 7
-# Explicitly pass b=d while skipping 'a'
-total = function2(b = d)
-print(total)
+# def function2(a = None , b = 0):  
+#     if a is None:
+#         a = 8
+#     return (a+b)/2
+# c = 5
+# d = 7
+# # Explicitly pass b=d while skipping 'a'
+# total = function2(b = d)
+# print(total)
+
+
+# Rcursive function
+
+def factorial(a):
+
+    if a == 1 or a == 0:
+        return 1
+    ans = a * factorial(a-1)
+    return ans
+
+c = 6
+b = factorial(c)
+print(b)    
