@@ -3,7 +3,7 @@
 # def function1():
 #     print('Ram Ram')
 
-# function1()
+# function1() #Function call
 
 
 #Function 2
@@ -18,12 +18,21 @@
 
 #Function 3
 
-def avg():
-    a = int(input("Enter you number: "))
-    b = int(input("Enter you number: "))
-    c = int(input("Enter you number: "))
-    d = int(input("Enter you number: "))
-    total = (a+b+c+d)/4
-    return total
+# def avg():
+#     a = int(input("Enter you number: "))
+#     b = int(input("Enter you number: "))
+#     c = int(input("Enter you number: "))
+#     d = int(input("Enter you number: "))
+#     total = (a+b+c+d)/4
+#     return total
 
-print(avg())
+# print(avg()) 
+
+#Function 4
+
+def greet(name):
+    gr = "Hello " + name
+    return gr
+
+a = input("Input name: ")
+print(greet(a))
