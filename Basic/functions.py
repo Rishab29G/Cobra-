@@ -125,12 +125,12 @@
 # * * 
 # *
 
-def print_pattern(n):
-    if(n == 0): return 
-    for i in range(n, 0, -1):
-        print(" * " * i)
+# def print_pattern(n):
+#     if(n == 0): return 
+#     for i in range(n, 0, -1):
+#         print(" * " * i)
 
-print_pattern(0)
+# print_pattern(0)
 
 
 # # Problem 5.1 
@@ -138,12 +138,12 @@ print_pattern(0)
 # #*  * 
 # #*  *  * 
 
-# def print_pattern(n):
-#.    if(n == 0): return 
-#     for i in range(0, n+1):
-#         print(" * " * i)
+def print_pattern(n):
+    if(n == 0): return 
+    for i in range(0, n+1):
+        print(" * " * i)
 
-# print_pattern(3)
+print_pattern(3)
 
 
 # Problem 7 
