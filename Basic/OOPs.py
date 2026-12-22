@@ -37,7 +37,7 @@ Mahaveer.getname()         # If the instance attribute of name is not define the
 
 
 
-
+'''
 class employee:          
     name = 'Raja'       
     language = "Hindi and English"      
@@ -71,11 +71,11 @@ Rishabh.getinfo()
 
 
 Saiayam = employee() # It means the default value of the class attribute.
-
+'''
 
 # Problem 1
 
-'''
+
 class Programmer:
     name = 'Rishabh'
     department = "Backhand"
@@ -98,4 +98,93 @@ class Programmer:
 
 Rishabh = Programmer()
 Rishabh.getinfo()
+
+
+
+#Problem 2
+'''
+class calculator:
+    num = 5
+    def __init__(self,num = None):
+        if num is not None:
+            self.num = num
+        print("Object is created")
+
+    def square(self):
+        print(f"Square of the number is: {self.num * self.num}")
+
+    @staticmethod
+    def greet():
+        print("Hello user")
+
+Rishabh = calculator(7)
+Rishabh.greet()
+Rishabh.square()
+'''
+
+
+# Problem 5
+
+# import random
+
+# class Train:
+
+
+    
+#     def __init__(self, trainNo):
+#         self.trainNo = trainNo
+
+#     def getFare(self, fro, to):
+#         print(f"The ticket fare of train number {self.trainNo} from {fro} to {to} is {random.randint(234, 2352)}")
+
+#     def book(self, fro, to):
+#         print(f"Ticket is booked in train no: {self.trainNo} from {fro} to {to}")
+
+#     def status(self):
+#         print(f"The train no {self.trainNo} is on time")
+
+# t = Train(23524)
+# t.book("Ahmedabad", "Mumbai")
+# t.getFare("Ahmedabad", "Mumbai")
+# t.status()
+
+
+
+# Logically correct version
+'''
+from random import randint
+class train:
+
+    
+   
+    def __init__(self,name = "Rishabh Ghuwalewala, "):
+        
+        self.Username = name
+        self.booking_id = randint(1111, 9999)
+        self.trainNo = None
+
+        print(f"Booking id for {self.Username} the booking id is {self.booking_id}")
+
+    def getFare(self, fro, to):
+        self.trainNo = randint(000000,999999)
+        print(f"The ticket fare of train number {self.trainNo} from {fro} to {to} is {randint(234, 2352)}")
+
+    def book(self, fro, to):
+        if self.trainNo is None:
+            print("No train selected yet!")
+        elif fro == to:
+            print("Invalid journey!")
+        else:
+            print(f"Ticket is booked in train no: {self.trainNo} from {fro} to {to}")
+
+    def status(self):
+        if self.trainNo is None:
+            print("No train selected yet!")
+        else:
+            print(f"Train {self.trainNo} is running on time")
+
+Nikita = train('Nikita')
+Nikita.getFare("Ahmedabad", "Mumbai")
+Nikita.book("Ahmedabad", "Mumbai")
+Nikita.status()
 '''
