@@ -102,22 +102,22 @@
 # Problem 3
 
 
-a = 5
-b = 7
-print(a, end = '')
-print(b)
+# a = 5
+# b = 7
+# print(a, end = '')
+# print(b)
 
 
 # Problem 4 Sum of n natural number
 
-# def sumof_n_number(a):
-#     if (a == 1):
-#         return 1
-#     answer = a + sumof_n_number(a-1)
-#     return answer
+def sumof_n_number(a):
+    if (a == 1):
+        return 1
+    answer = a + sumof_n_number(a-1)
+    return answer
 
-# n = 10
-# print(sumof_n_number(n))
+n = 10
+print(sumof_n_number(n))
 
 # Problem 5
 # * * * *    for  example: n = 4
