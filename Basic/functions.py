@@ -73,13 +73,89 @@
 
 # Rcursive function
 
-def factorial(a):
+# def factorial(a):
 
-    if a == 1 or a == 0:
-        return 1
-    ans = a * factorial(a-1)
-    return ans
+#     if a == 1 or a == 0:
+#         return 1
+#     ans = a * factorial(a-1)
+#     return ans
 
-c = 6
-b = factorial(c)
-print(b)    
+# c = 6
+# b = factorial(c)
+# print(b)    
+
+
+# Problem 1
+
+def greater_number(a, b,c):
+    if(a >= b and a >= c): return a
+    elif(b >= a and b >= c): return b
+    else : return c
+a = 5
+b = 5000
+c = 54562
+d = greater_number(a,b,c)
+print(f"{d} is the greatest number")
+
+
+
+# Problem 3
+
+
+# a = 5
+# b = 7
+# print(a, end = '')
+# print(b)
+
+
+# Problem 4 Sum of n natural number
+
+# def sumof_n_number(a):
+#     if (a == 1):
+#         return 1
+#     answer = a + sumof_n_number(a-1)
+#     return answer
+
+# n = 10
+# print(sumof_n_number(n))
+
+# Problem 5
+# * * * *    for  example: n = 4
+# * * *
+# * * 
+# *
+
+# def print_pattern(n):
+#     if(n == 0): return 
+#     for i in range(n, 0, -1):
+#         print(" * " * i)
+
+# print_pattern(0)
+
+
+# # Problem 5.1 
+# #*        for n = 3
+# #*  * 
+# #*  *  * 
+
+# def print_pattern(n):
+#.    if(n == 0): return 
+#     for i in range(0, n+1):
+#         print(" * " * i)
+
+# print_pattern(3)
+
+
+# Problem 7 
+
+# a = ["Rishabh Ghuwalewala", "Laxmi Ghuwalewala", "Krishna Ghuwalewala"]
+
+# def rem(l, word):
+#     n = []
+#     for i in l:
+#         if not(i == word):
+#             n.append(i.strip(word))
+#     return n
+
+# print(rem(a, "wala"))
+
