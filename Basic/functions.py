@@ -110,14 +110,14 @@
 
 # Problem 4 Sum of n natural number
 
-def sumof_n_number(a):
-    if (a == 1):
-        return 1
-    answer = a + sumof_n_number(a-1)
-    return answer
+# def sumof_n_number(a):
+#     if (a == 1):
+#         return 1
+#     answer = a + sumof_n_number(a-1)
+#     return answer
 
-n = 10
-print(sumof_n_number(n))
+# n = 10
+# print(sumof_n_number(n))
 
 # Problem 5
 # * * * *    for  example: n = 4
@@ -125,12 +125,12 @@ print(sumof_n_number(n))
 # * * 
 # *
 
-# def print_pattern(n):
-#     if(n == 0): return 
-#     for i in range(n, 0, -1):
-#         print(" * " * i)
+def print_pattern(n):
+    if(n == 0): return 
+    for i in range(n, 0, -1):
+        print(" * " * i)
 
-# print_pattern(0)
+print_pattern(0)
 
 
 # # Problem 5.1 
