@@ -138,24 +138,24 @@
 # #*  * 
 # #*  *  * 
 
-def print_pattern(n):
-    if(n == 0): return 
-    for i in range(0, n+1):
-        print(" * " * i)
+# def print_pattern(n):
+#     if(n == 0): return 
+#     for i in range(0, n+1):
+#         print(" * " * i)
 
-print_pattern(3)
+# print_pattern(3)
 
 
 # Problem 7 
 
-# a = ["Rishabh Ghuwalewala", "Laxmi Ghuwalewala", "Krishna Ghuwalewala"]
+a = ["Rishabh Ghuwalewala", "Laxmi Ghuwalewala", "Krishna Ghuwalewala"]
 
-# def rem(l, word):
-#     n = []
-#     for i in l:
-#         if not(i == word):
-#             n.append(i.strip(word))
-#     return n
+def rem(l, word):
+    n = []
+    for i in l:
+        if not(i == word):
+            n.append(i.strip(word))
+    return n
 
-# print(rem(a, "wala"))
+print(rem(a, "wala"))
 
