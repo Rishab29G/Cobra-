@@ -1,3 +1,4 @@
+'''
 class employee:            # Class Defination
             
     language = "Hindi and English"      # Defining Class Attributes 
@@ -30,13 +31,14 @@ print(Mahaveer.name, Mahaveer.salary)
 Mahaveer.getinfo()         # or employee.getinfo(Rishabh)
 Mahaveer.getname()         # If the instance attribute of name is not define then it will give the error
 
+'''
 
 
 
 
 
 
-'''class employee:          
+class employee:          
     name = 'Raja'       
     language = "Hindi and English"      
     salary = 1200000
@@ -69,7 +71,7 @@ Rishabh.getinfo()
 
 
 Saiayam = employee() # It means the default value of the class attribute.
-'''
+
 
 # Problem 1
 
