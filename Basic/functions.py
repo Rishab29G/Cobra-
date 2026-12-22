@@ -87,25 +87,25 @@
 
 # Problem 1
 
-def greater_number(a, b,c):
-    if(a >= b and a >= c): return a
-    elif(b >= a and b >= c): return b
-    else : return c
-a = 5
-b = 5000
-c = 54562
-d = greater_number(a,b,c)
-print(f"{d} is the greatest number")
+# def greater_number(a, b,c):
+#     if(a >= b and a >= c): return a
+#     elif(b >= a and b >= c): return b
+#     else : return c
+# a = 5
+# b = 5000
+# c = 54562
+# d = greater_number(a,b,c)
+# print(f"{d} is the greatest number")
 
 
 
 # Problem 3
 
 
-# a = 5
-# b = 7
-# print(a, end = '')
-# print(b)
+a = 5
+b = 7
+print(a, end = '')
+print(b)
 
 
 # Problem 4 Sum of n natural number
