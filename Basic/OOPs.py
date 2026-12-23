@@ -102,7 +102,7 @@ Rishabh.getinfo()
 
 
 #Problem 2
-
+'''
 class calculator:
     num = 5
     def __init__(self,num = None):
@@ -120,33 +120,33 @@ class calculator:
 Rishabh = calculator(7)
 Rishabh.greet()
 Rishabh.square()
-
+'''
 
 
 # Problem 5
 
-# import random
+import random
 
-# class Train:
+class Train:
 
 
     
-#     def __init__(self, trainNo):
-#         self.trainNo = trainNo
+    def __init__(self, trainNo):
+        self.trainNo = trainNo
 
-#     def getFare(self, fro, to):
-#         print(f"The ticket fare of train number {self.trainNo} from {fro} to {to} is {random.randint(234, 2352)}")
+    def getFare(self, fro, to):
+        print(f"The ticket fare of train number {self.trainNo} from {fro} to {to} is {random.randint(234, 2352)}")
 
-#     def book(self, fro, to):
-#         print(f"Ticket is booked in train no: {self.trainNo} from {fro} to {to}")
+    def book(self, fro, to):
+        print(f"Ticket is booked in train no: {self.trainNo} from {fro} to {to}")
 
-#     def status(self):
-#         print(f"The train no {self.trainNo} is on time")
+    def status(self):
+        print(f"The train no {self.trainNo} is on time")
 
-# t = Train(23524)
-# t.book("Ahmedabad", "Mumbai")
-# t.getFare("Ahmedabad", "Mumbai")
-# t.status()
+t = Train(23524)
+t.book("Ahmedabad", "Mumbai")
+t.getFare("Ahmedabad", "Mumbai")
+t.status()
 
 
 
