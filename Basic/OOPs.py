@@ -125,33 +125,33 @@ Rishabh.square()
 
 # Problem 5
 
-import random
+# import random
 
-class Train:
+# class Train:
 
 
     
-    def __init__(self, trainNo):
-        self.trainNo = trainNo
+#     def __init__(self, trainNo):
+#         self.trainNo = trainNo
 
-    def getFare(self, fro, to):
-        print(f"The ticket fare of train number {self.trainNo} from {fro} to {to} is {random.randint(234, 2352)}")
+#     def getFare(self, fro, to):
+#         print(f"The ticket fare of train number {self.trainNo} from {fro} to {to} is {random.randint(234, 2352)}")
 
-    def book(self, fro, to):
-        print(f"Ticket is booked in train no: {self.trainNo} from {fro} to {to}")
+#     def book(self, fro, to):
+#         print(f"Ticket is booked in train no: {self.trainNo} from {fro} to {to}")
 
-    def status(self):
-        print(f"The train no {self.trainNo} is on time")
+#     def status(self):
+#         print(f"The train no {self.trainNo} is on time")
 
-t = Train(23524)
-t.book("Ahmedabad", "Mumbai")
-t.getFare("Ahmedabad", "Mumbai")
-t.status()
+# t = Train(23524)
+# t.book("Ahmedabad", "Mumbai")
+# t.getFare("Ahmedabad", "Mumbai")
+# t.status()
 
 
 
 # Logically correct version
-'''
+
 from random import randint
 class train:
 
@@ -187,5 +187,5 @@ Nikita = train('Nikita')
 Nikita.getFare("Ahmedabad", "Mumbai")
 Nikita.book("Ahmedabad", "Mumbai")
 Nikita.status()
-'''
+
 
