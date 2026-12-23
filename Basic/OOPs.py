@@ -75,7 +75,7 @@ Saiayam = employee() # It means the default value of the class attribute.
 
 # Problem 1
 
-
+'''
 class Programmer:
     name = 'Rishabh'
     department = "Backhand"
@@ -98,11 +98,11 @@ class Programmer:
 
 Rishabh = Programmer()
 Rishabh.getinfo()
-
+'''
 
 
 #Problem 2
-'''
+
 class calculator:
     num = 5
     def __init__(self,num = None):
@@ -120,7 +120,7 @@ class calculator:
 Rishabh = calculator(7)
 Rishabh.greet()
 Rishabh.square()
-'''
+
 
 
 # Problem 5
@@ -188,3 +188,4 @@ Nikita.getFare("Ahmedabad", "Mumbai")
 Nikita.book("Ahmedabad", "Mumbai")
 Nikita.status()
 '''
+
