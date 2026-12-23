@@ -151,7 +151,7 @@ Rishabh.square()
 
 
 # Logically correct version
-
+'''
 from random import randint
 class train:
 
@@ -187,5 +187,4 @@ Nikita = train('Nikita')
 Nikita.getFare("Ahmedabad", "Mumbai")
 Nikita.book("Ahmedabad", "Mumbai")
 Nikita.status()
-
-
+'''
