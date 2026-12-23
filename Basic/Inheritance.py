@@ -22,7 +22,7 @@ b.showlanguage()
 
 # Multiple Inheritance
 
-
+'''
 class Employee:
     name = 'Rishabh Ghuwalewala'
     company = "Laxmi Private and Coperate"
@@ -52,3 +52,23 @@ b.jobrole()
 c.show()
 c.showlanguage()
 c.jobrole()
+'''
+
+# Multi Level Inheritance
+
+class Employee:
+    name = 'Rishabh Ghuwalewala'
+    company = "Laxmi Private and Coperate"
+
+    def show(self):
+        print(f"The name of the employee is {self.name} and works in company {self.company}")
+
+class Coder(Employee):
+    domain = "AI Engineer"
+    def jobrole(self):
+        print(f"The Jor role of is {self.domain}")
+
+class Manager(Coder):
+    workrole = "Manager"
+    def position(self):
+        print(f"The position of {self.name} is {self.workrole}")
