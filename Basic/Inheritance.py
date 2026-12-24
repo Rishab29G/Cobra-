@@ -56,6 +56,7 @@ c.jobrole()
 
 # Multi Level Inheritance
 
+'''
 class Employee:
     name = 'Rishabh Ghuwalewala'
     company = "Laxmi Private and Coperate"
@@ -72,3 +73,112 @@ class Manager(Coder):
     workrole = "Manager"
     def position(self):
         print(f"The position of {self.name} is {self.workrole}")
+
+a = Employee()
+print(a.name)
+# print(a.domain) Throws an error
+b = Coder()
+print(Coder.name)
+# print(Coder.workrole)  Throws an error
+c = Manager()
+print(Manager.name, Manager.company, Manager.domain, Manager.workrole)
+'''
+
+
+# super() Method. It allows running the constructor of the parent class. It calls the constructor of base class
+# super() method is used to access the method of a parent class/super class in a derived class
+
+
+
+class Employee:
+    name = 'Rishabh Ghuwalewala'
+    company = "Laxmi Private and Coperate"
+    def __init__(self):
+        print("The Employee constructor is called")
+    def show(self):
+        print(f"The name of the employee is {self.name} and works in company {self.company}")
+
+class Coder(Employee):
+    domain = "AI Engineer"
+    
+    def __init__(self):
+        super().__init__()
+        print("The Coder constructor is called")
+    def jobrole(self):
+        print(f"The Jor role of is {self.domain}")
+
+class Manager(Coder):
+    workrole = "Manager"
+    def __init__(self):
+        super().__init__()
+        print("The Manager constructor is called")
+    def position(self):
+        print(f"The position of {self.name} is {self.workrole}")
+
+a = Employee()
+b = Coder()
+c = Manager()
+
+
+
+# Class method      It strictly ensures the class attribute for object attribute value
+
+'''
+class Employee:
+    a = 1
+
+    @classmethod        # After writing classmethod we will strictly only see value of a = 1
+    def show(cls):
+        print(f"The value of class attribute is {cls.a}")
+
+    def show2(cls):
+            print(f"The value of class attribute is {cls.a}")
+
+e = Employee()
+e.a = 50
+e.show2()        # It still showa the old value
+e.show()
+'''
+
+# @Property          @property allows us to access a method like an attribute without parentheses.
+
+'''
+class Employee:
+
+    @property
+    def get_name(self):
+        return "Rishabh Ghuwalewala"
+
+
+e = Employee()
+
+print(e.get_name)
+'''
+
+# @Setter
+
+class Employee:
+
+    
+    def __init__(self, name = "Rishabh Ghuwalewala"):
+        self.name = name
+
+    @property
+    def get_name(self):
+        print(f"The name is {self.name}")
+
+    @get_name.setter
+    def get_name(self, name):
+        self.name = name
+        
+        
+
+
+a = Employee("Rishabh")
+a.get_name
+a.get_name = "Hetvi"        # Gives error, if you haven't defined setter
+a.get_name
+
+
+
+
