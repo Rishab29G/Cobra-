@@ -156,7 +156,7 @@ print(e.get_name)
 '''
 
 # @Setter
-
+'''
 class Employee:
 
     
@@ -178,7 +178,20 @@ a = Employee("Rishabh")
 a.get_name
 a.get_name = "Hetvi"        # Gives error, if you haven't defined setter
 a.get_name
+'''
 
 
+# Operator Overloading
 
+class Number:
+    def __init__(self, n):
+        self.n = n
+
+    def __add__(self, other):
+        return self.n + other.n
+
+n = Number(1)
+m = Number(2)
+
+print(n+m)
 
