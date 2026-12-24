@@ -123,7 +123,7 @@ c = Manager()
 
 # Class method      It strictly ensures the class attribute for object attribute value
 
-
+'''
 class Employee:
     a = 1
 
@@ -138,11 +138,11 @@ e = Employee()
 e.a = 50
 e.show2()        # It still showa the old value
 e.show()
-
+'''
 
 # @Property          @property allows us to access a method like an attribute without parentheses.
 
-'''
+
 class Employee:
 
     @property
@@ -153,7 +153,7 @@ class Employee:
 e = Employee()
 
 print(e.get_name)
-'''
+
 
 # @Setter
 
