@@ -142,7 +142,7 @@ e.show()
 
 # @Property          @property allows us to access a method like an attribute without parentheses.
 
-
+'''
 class Employee:
 
     @property
@@ -153,7 +153,7 @@ class Employee:
 e = Employee()
 
 print(e.get_name)
-
+'''
 
 # @Setter
 
