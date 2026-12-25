@@ -268,6 +268,7 @@ c.bark()
 
 # Problem 3
 
+'''
 class Employee:
 
     def __init__(self, name , salary):
@@ -288,3 +289,27 @@ class Employee:
 a = Employee("Rishabh", 1000000)
 # a.increment
 a.increment = 3.4
+'''
+
+#Problem 4          @@@@@@ Important understanding in return type
+
+
+class Complex:
+
+    def __init__(self, x = 0.0, y = 0.0):
+        self.cx = x
+        self.cy = y
+    def __add__(self, other):
+        return Complex((self.cx + other.cx), (self.cy + other.cy))
+
+    def __str__(self):
+        return f"{self.cx} + {self.cy}i"
+
+    def __mul__(self, other):
+            return Complex((self.cx * other.cx), (self.cy * other.cy))
+
+a = Complex(3, 5)
+b = Complex(3, 5)
+
+print(a+b)
+print(a*b)
