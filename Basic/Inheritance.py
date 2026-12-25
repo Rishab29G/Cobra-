@@ -393,7 +393,7 @@ print(v1*v2)
 '''
 
 # Probelm 7.1 different solution
-
+'''
 class Vector:
 
     def __init__(self,l = 0):
@@ -408,4 +408,6 @@ class Vector:
 v1 = Vector([1,2,3])  # Given in form of list
 v2 = Vector([4,5,6])
 print(len(v1))
+'''
+
 
