@@ -1,3 +1,4 @@
+'''
 import random 
 n = random.randint(1,100)
 guesses = 0
@@ -9,10 +10,23 @@ for i in range(1,100):
         print("Lower number please")
     elif a < n:
         print("Higher number please")
-    elif a == n: 
+    else: 
         print("Congratulations! you have guess the number")
         break
+
+print(f"Total guesses were {guesses}")
+'''
+
+import random
+n = random.randint(1,50)
+guesses = 0
+a = -1
+while(a != n):
+    guesses += 1
+    a = int(input("Guess the number: "))
+    if (a > n): 
+        print("Lower number please")
     else:
-        print("Invalid input")
+        print("Higher number please")
 
 print(f"Total guesses were {guesses}")
