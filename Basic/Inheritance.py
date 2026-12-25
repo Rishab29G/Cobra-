@@ -200,6 +200,7 @@ print(n+m)
 
 # Problem 1
 
+'''
 class two_dvector:
 
     def __init__(self, x = 0.0, y = 0.0):
@@ -230,3 +231,35 @@ a.show2d
 
 b = three_dvector(0 ,0 , 6.45)
 b.show3d
+'''
+
+# Problem 2
+
+class Animal:
+
+    def __init__(self, aname = 'Lion'):
+        self.name = aname
+        print(f"Animal name is {self.name}")
+
+class Pets(Animal):
+
+    def __init__(self, aname = 'Dog'):
+        super().__init__(aname)
+        print(f"Pet name is {self.name}")
+
+
+class Dog(Pets):
+
+    def __init__(self, aname='Dog'):
+        super().__init__(aname)
+        print(f"{self.name} is a pet type")
+
+    @staticmethod
+    def bark():
+        print("Bhow Bhow Bhow Bhow")
+        
+
+# a = Animal("Lepord")
+# b = Pets("Dog")
+c = Dog("Dog")
+c.bark()
