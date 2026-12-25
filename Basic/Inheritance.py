@@ -235,6 +235,7 @@ b.show3d
 
 # Problem 2
 
+'''
 class Animal:
 
     def __init__(self, aname = 'Lion'):
@@ -263,3 +264,27 @@ class Dog(Pets):
 # b = Pets("Dog")
 c = Dog("Dog")
 c.bark()
+'''
+
+# Problem 3
+
+class Employee:
+
+    def __init__(self, name , salary):
+        self.fname = name
+        self.fsalary = salary
+        print(f"The name of the employee is {self.fname} and salary is {self.fsalary}")
+
+    @property
+    def increment(self):
+        self.fsalary = self.fsalary * 1.25
+        print(f"The new salary of {self.fname} is {self.fsalary}")
+
+    @increment.setter
+    def increment(self, a = 1.25):
+        self.fsalary = self.fsalary * a
+        print(f"The new salary of {self.fname} is {self.fsalary}")
+
+a = Employee("Rishabh", 1000000)
+# a.increment
+a.increment = 3.4
