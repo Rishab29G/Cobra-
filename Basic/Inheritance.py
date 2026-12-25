@@ -183,6 +183,7 @@ a.get_name
 
 # Operator Overloading
 
+'''
 class Number:
     def __init__(self, n):
         self.n = n
@@ -194,4 +195,38 @@ n = Number(1)
 m = Number(2)
 
 print(n+m)
+'''
 
+
+# Problem 1
+
+class two_dvector:
+
+    def __init__(self, x = 0.0, y = 0.0):
+        self.x = x
+        self.y = y
+        print("Constructed a 2d Vector")
+
+    @property
+    def show2d(self):
+        print(f"Value of x: {self.x}; Valie of y: {self.y}")
+
+class three_dvector(two_dvector):
+    
+
+    def __init__(self,x, y, z = 0.0):
+        super().__init__(x, y)
+        self.z = z
+        print("Constructed a 3d Vector")
+
+    @property
+    def show3d(self):
+        print(f"Value of x: {self.x}; Valie of y: {self.y}; Value of z: {self.z}")
+
+
+
+a = two_dvector()
+a.show2d
+
+b = three_dvector(0 ,0 , 6.45)
+b.show3d
