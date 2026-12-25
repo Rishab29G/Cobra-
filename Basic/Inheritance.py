@@ -293,7 +293,7 @@ a.increment = 3.4
 
 #Problem 4          @@@@@@ Important understanding in return type
 
-
+'''
 class Complex:
 
     def __init__(self, x = 0.0, y = 0.0):
@@ -313,3 +313,28 @@ b = Complex(3, 5)
 
 print(a+b)
 print(a*b)
+'''
+
+# Problem 5
+
+class Vector:
+
+    def __init__(self, x = 0, y = 0, z = 0):
+        self.x = x
+        self.y = y
+        self.z = z
+
+    def __add__(self, other):
+        result =  Vector((self.x + other.x), (self.y + other.y), (self.z + other.z))
+        return result
+    def __str__(self):
+        return f"Vector({self.x}, {self.y}, {self.z})"
+    def __mul__(self, other):
+        result = Vector(self.x * other.x + self.y * other.y + self.z * other.z)
+        return result
+    
+v1 = Vector(1,2,3)
+v2 = Vector(4,5,6)
+
+print(v1+v2)
+print(v1*v2)
