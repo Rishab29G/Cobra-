@@ -86,7 +86,7 @@ print(dict3)
 # -------------------------------------------------------------------------------------------------------------------------
 
 #Exception Handling in Python
-
+'''
 try:
     print(10/0)
 except ZeroDivisionError as e:
@@ -103,5 +103,30 @@ try:
 except Exception as e:
     #print(e)
     print("Only integer inputs allowed ")
+'''
+
+
+def divide_numbers(a, b):
+    try:
+        result = a / b
+        print(f"Result: {result}")
+    except ZeroDivisionError:
+        print("Error: You cannot divide by zero.")
+    except TypeError:
+        print("Error: Please enter valid numbers, not text.")
+    except:
+        print("Error: Something else went wrong.")
+
+    print("Program continues running normally!\n")
+
+
+# 1. Triggers ZeroDivisionError
+divide_numbers(10, 0)
+
+# 2. Triggers TypeError
+divide_numbers(10, "two")
+
+# 3. No error
+divide_numbers(10, 2)
 
 
