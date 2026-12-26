@@ -105,7 +105,7 @@ except Exception as e:
     print("Only integer inputs allowed ")
 '''
 
-
+'''
 def divide_numbers(a, b):
     try:
         result = a / b
@@ -128,5 +128,18 @@ divide_numbers(10, "two")
 
 # 3. No error
 divide_numbers(10, 2)
+'''
+
+
+# Raising Exceptions
+a = int(input("Enter the value of First number: "))
+b = int(input("Enter the value of Second number: "))
+
+if(b == 0):
+    raise ZeroDivisionError("Our program is not meant to divide numbers by zero")
+else:
+    print(f"The divison value is {a/b}")
+
+
 
 
