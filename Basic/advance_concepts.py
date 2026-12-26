@@ -10,7 +10,7 @@ print(n)
 # Types Defination in Python.  
 # Type hints are added using the colon (:) syntax for variables and the -> syntax for ftncion return types.
 
-
+'''
 n : int = 5
 
 name : str = "Rishabh Ghuwalewala"
@@ -19,6 +19,26 @@ def sum(a : int, b : int) -> int:
     return a+b
 
 print(sum(3,4))
+'''
 
+
+
+from typing import List, Tuple, Dict, Union
+
+#List of Integers
+numbers: List[int] = [1,2,3,4,5]
+print(numbers)
+
+#Tuple of string and a integer
+person: Tuple[str, int] = ('Alice', 30)
+print(person)
+
+#Dictonary with strings key and integers values
+scores: Dict[str, int] = {"Rishabh" : 90, "Nikita" : 91, "Hetvi": 92} 
+print(scores)
+
+#Union type of variables that can hold strings and integers
+a: Union[int, str] = "ID24QF6"
+print(a)
 
 
