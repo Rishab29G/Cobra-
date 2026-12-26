@@ -76,11 +76,32 @@ print(week(n))
 
 # Dictionary Merge
 
-
+'''
 dict1 = {'a':1, 'b':2}
 dict2 = {'c':3, 'd':4}
 dict3 = dict1 | dict2
 print(dict3)
+'''
 
+# -------------------------------------------------------------------------------------------------------------------------
+
+#Exception Handling in Python
+
+try:
+    print(10/0)
+except ZeroDivisionError as e:
+#    print("Cannot divide by zero")
+    print(e)
+ 
+print("Thank you")
+'''
+
+'''
+try:
+    a= int(input("Enter the value of a: "))
+
+except Exception as e:
+    #print(e)
+    print("Only integer inputs allowed ")
 
 
