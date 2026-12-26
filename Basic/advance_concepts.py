@@ -177,7 +177,7 @@ main()
 # -------------------------------------------------------------------------------------------------------------------------
 
 #Global variable
-
+'''
 a = 89
 
 def fun():
@@ -187,6 +187,19 @@ def fun():
 
 fun()
 print(a)
+'''
+
+
+# -------------------------------------------------------------------------------------------------------------------------
+
+# Enumerate      The `enumerate` function adds a counter to an iterable and returns it. 
+
+list1 = [1,2,3,4,5]
+
+for index,value in enumerate(list1):
+    print(f"The item number at index {index} is {value}")
+
+
 
 
 
