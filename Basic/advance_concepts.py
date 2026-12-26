@@ -193,11 +193,20 @@ print(a)
 # -------------------------------------------------------------------------------------------------------------------------
 
 # Enumerate      The `enumerate` function adds a counter to an iterable and returns it. 
-
+'''
 list1 = [1,2,3,4,5]
 
 for index,value in enumerate(list1):
     print(f"The item number at index {index} is {value}")
+'''
+
+# -------------------------------------------------------------------------------------------------------------------------
+# List Comprehension
+
+l = [1,2,3,4,5]
+
+square_l = [i*i for i in l]
+print(square_l)
 
 
 
