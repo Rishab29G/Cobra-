@@ -45,7 +45,7 @@ print(a)
 # -------------------------------------------------------------------------------------------------------------------------
 
 # MATCH case       Is switch case for pytin language 
-
+'''
 def week(value):
     match value:
         case 1:
@@ -70,6 +70,17 @@ def week(value):
 
 n = int(input("Enter the day: "))
 print(week(n))
+'''
+
+# -------------------------------------------------------------------------------------------------------------------------
+
+# Dictionary Merge
+
+
+dict1 = {'a':1, 'b':2}
+dict2 = {'c':3, 'd':4}
+dict3 = dict1 | dict2
+print(dict3)
 
 
 
