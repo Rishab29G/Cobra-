@@ -144,7 +144,7 @@ else:
 
 
 #Try with else clause       Goes into the `else` block if the `try` block runs successfully without creating an exception. 
-
+'''
 try:
     a = int(input("Enter the value of First number: "))
     print(a)
@@ -154,6 +154,44 @@ except Exception as e:
 
 else:                                    # This executed only when try is successfull
     print("Running inside else block")
+'''
+
+
+# Try with Finally      finally is executed no matter what, even if the return is triggered in the function
+
+def main():
+    try: 
+       a = int(input("Enter the value of First number: "))
+       print(a)
+       return 
+    except Exception as e:
+        print(e)
+        return
+    finally:
+        print("No matter, finally will always run")
+
+main()
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
