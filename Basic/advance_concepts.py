@@ -22,7 +22,7 @@ print(sum(3,4))
 '''
 
 
-
+'''
 from typing import List, Tuple, Dict, Union
 
 #List of Integers
@@ -40,5 +40,36 @@ print(scores)
 #Union type of variables that can hold strings and integers
 a: Union[int, str] = "ID24QF6"
 print(a)
+'''
+
+# -------------------------------------------------------------------------------------------------------------------------
+
+# MATCH case       Is switch case for pytin language 
+
+def week(value):
+    match value:
+        case 1:
+            return "Sunday"
+        case 2:
+            return "Monday"
+        case 3:
+            return "Tuesday"
+        case 4:
+            return "Wednesday"
+        case 5:
+            return "Thrusday"
+        case 6:
+            return "Friday"
+        case 7:
+            return "Saturday"
+        case 8:
+            return "Not valid input"
+            
+        case _:                        #Default case
+            return "Unknown Status"
+
+n = int(input("Enter the day: "))
+print(week(n))
+
 
 
