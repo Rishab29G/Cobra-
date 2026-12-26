@@ -158,7 +158,7 @@ else:                                    # This executed only when try is succes
 
 
 # Try with Finally      finally is executed no matter what, even if the return is triggered in the function
-
+'''
 def main():
     try: 
        a = int(input("Enter the value of First number: "))
@@ -171,6 +171,25 @@ def main():
         print("No matter, finally will always run")
 
 main()
+'''
+
+
+# -------------------------------------------------------------------------------------------------------------------------
+
+#Global variable
+
+a = 89
+
+def fun():
+    global a
+    a = 33
+    print(a)
+
+fun()
+print(a)
+
+
+
 
 
     
