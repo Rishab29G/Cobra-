@@ -132,6 +132,7 @@ divide_numbers(10, 2)
 
 
 # Raising Exceptions
+'''
 a = int(input("Enter the value of First number: "))
 b = int(input("Enter the value of Second number: "))
 
@@ -139,7 +140,20 @@ if(b == 0):
     raise ZeroDivisionError("Our program is not meant to divide numbers by zero")
 else:
     print(f"The divison value is {a/b}")
+'''
 
+
+#Try with else clause       Goes into the `else` block if the `try` block runs successfully without creating an exception. 
+
+try:
+    a = int(input("Enter the value of First number: "))
+    print(a)
+
+except Exception as e:
+    print(e)
+
+else:                                    # This executed only when try is successfull
+    print("Running inside else block")
 
 
 
