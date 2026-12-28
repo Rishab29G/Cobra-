@@ -5,11 +5,11 @@ import musiclibrary
 
 
 recognizer = sr.Recognizer()
-engine = pyttsx3.init()
+engine = pyttsx3.init()   # This initializes the text-to-speech engine.
 
 def speak(text):
     engine.say(text)
-    engine.runAndWait()
+    engine.runAndWait()   # This processes the speech queue and waits until the speech has finished.
 
 def process_command(c):
     if c.lower() in ["open google", "hey google", "google"]:
@@ -30,13 +30,13 @@ if __name__ == "__main__":
     speak("Initializing Jarvis .......")
 
     while True:
-        r = sr.Recognizer()
+        r = sr.Recognizer()           # Creates a speech recognizer object 
         print("recognizing....")
         try:
-            with sr.Microphone() as source:
+            with sr.Microphone() as source:            # Access your microphone
                 print("Listening....")
-                audio = r.listen(source, timeout=2, phrase_time_limit=1)
-            word = r.recognize_google(audio)
+                audio = r.listen(source, timeout=2, phrase_time_limit=1)   # Records audio from microphone
+            word = r.recognize_google(audio)  # Converts recorded audio into text using Google's speech recognition service.
             if(word.lower() == "jarvis"):
                 speak("Yaa")
 
