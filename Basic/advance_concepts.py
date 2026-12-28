@@ -202,23 +202,81 @@ for index,value in enumerate(list1):
 
 # -------------------------------------------------------------------------------------------------------------------------
 # List Comprehension
-
+'''
 l = [1,2,3,4,5]
 
 square_l = [i*i for i in l]
 print(square_l)
+'''
+
+# Tomorrows Commit
+# -------------------------------------------------------------------------------------------------------------------------
+
+# Lambda Function
+'''
+# def sqaure(a):             Normal function
+#     return a*a
+# b = 9
+# print(sqaure(b))
 
 
+square  = lambda x : x*x        Lambda Function
+print(square(6))
+
+sum = lambda a,b,c : a + b + c
+print(sum(1,2,3))
+'''
+
+# -------------------------------------------------------------------------------------------------------------------------
+
+# Join Methods
+'''
+l = ["Apples", "Banana", "Mango"]
+print(l)
+final = ' : '.join(l)
+print(final)
+'''
 
 
+# -------------------------------------------------------------------------------------------------------------------------
+
+# Map   Using one function for all the elements 
+'''
+l = [1,2,3,4,5]
+
+sqaure  = lambda x : x*x
+
+ans = map(sqaure, l)
+print(list(ans))
+'''
+# -------------------------------------------------------------------------------------------------------------------------
+
+# Filter   It filter the rrequired from the input, where as map just applies the required function
+'''
+l = [1,2,3,4,5,6,7,8,9,10]
+
+def even(n):
+    if n%2 == 0:
+        return True
+    return False
+
+ans = map(even, l)
+print(list(ans))
+
+onlyEven = filter(even, l)
+print(list(onlyEven))
+'''
 
 
+# -------------------------------------------------------------------------------------------------------------------------
 
-    
-
-
-
-
+# Reduce    It applies a rolling computation to sequential pair of elements 
+'''
+from functools import reduce
+l = [1,2,3,4,5]
+sum = lambda a, b: a+b
+print(reduce(sum, l))       # ((((1+2) + 3)  + 4) + 5) = 15
+'''
 
 
 
