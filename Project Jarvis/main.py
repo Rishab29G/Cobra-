@@ -2,10 +2,13 @@ import speech_recognition as sr   # converts spoken audio into written text (spe
 import webbrowser
 import pyttsx3     # tool that turns written text into spoken words without needing the internet
 import musiclibrary
-
+import requests
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()   # This initializes the text-to-speech engine.
+
+
+
 
 def speak(text):
     engine.say(text)
@@ -25,6 +28,11 @@ def process_command(c):
         link = musiclibrary.music[song]
         webbrowser.open(link)
 
+        
+
+
+
+        
 
 if __name__ == "__main__":
     speak("Initializing Jarvis .......")
