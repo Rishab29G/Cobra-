@@ -23,3 +23,7 @@ a = (0,1,2,3,4,5,6, 'Rishabh Ghuwalewala', False)
 print(type(a))
 print(a.count(1))
 print(len(a))
+
+
+# working with tuple is much more efficient than working with list.
+#  Also, creation time of tuple is much faster than list and also less space is occupied by tuple than the list. 
