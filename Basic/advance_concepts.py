@@ -173,6 +173,61 @@ def main():
 main()
 '''
 
+# Advance Errors and exception
+
+#a = 5 + '10'    # Gives TypeError 
+#import rishabjfbaskiu  # Gives ModuleNotFoundError
+#a = 5
+#b = c   # Gives NameError
+#a = [1,2,3]
+#a.remove(5)
+#print(a)  # Gives ValueError
+# IndexError is index is not available
+# KeyError if the key doesn't exists in dictonary
+# ZeroDivisionError
+x = -5
+# if x < 0:
+#     raise Exception("x should be positive")
+# assert (x >=0), "x should not b positive"    # assert raises the AssertionError
+
+try:
+    a = 5/0
+except:
+    print("An error happend")
+try:
+    a = x/5
+    b = 5 + '10'
+except ZeroDivisionError as e:
+    print(e)  
+except TypeError as e:
+    print(e)
+else:
+    print("Sab changa see")
+
+
+# Defining our own exceptions
+class ValueTooHighError(Exception):
+    print("Rishabh is crazyy for astrology")
+    pass
+class ValueTooSmallError(Exception):
+    def __init__(self, message, value):
+        self.message = message
+        self.value = value
+    def __str__(self):
+        return f"{self.message}: {self.value}"
+
+def test_value(x):
+    if x > 100:
+        raise ValueTooHighError("An error is generated")   # raise ValueTooHighError
+    if x < 10:
+        raise ValueTooSmallError('Too small too small', x)
+try:
+    test_value(3)
+except ValueTooHighError as e: 
+    print(e)
+except ValueTooSmallError as e:
+    print(e)
+
 
 # -------------------------------------------------------------------------------------------------------------------------
 
@@ -213,18 +268,28 @@ print(square_l)
 # -------------------------------------------------------------------------------------------------------------------------
 
 # Lambda Function
-'''
+
 # def sqaure(a):             Normal function
 #     return a*a
 # b = 9
 # print(sqaure(b))
 
-
-square  = lambda x : x*x        Lambda Function
+'''
+square  = lambda x : x*x       # Lambda Function
 print(square(6))
 
 sum = lambda a,b,c : a + b + c
 print(sum(1,2,3))
+
+points2D = [(1,2), (15,1), (5, -1), (10,4)]
+points2D_sorted = sorted(points2D, key=lambda x: x[1]) # Sorts according to second argument to    #points2D_sorted = sorted(points2D)
+print(points2D)
+print(points2D_sorted)
+
+# map(func, seq)
+a = [1,2,3,4,5]
+b = map(lambda s: s*2, a)     # c = [x*2 for x in a]
+print(list(b))                # print(c)
 '''
 
 # -------------------------------------------------------------------------------------------------------------------------
