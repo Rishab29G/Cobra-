@@ -37,7 +37,7 @@ print(list(acc))
 print(list(acc1))
 print(list(acc2))
 '''
-
+'''
 from itertools import groupby # The group by functions make an iterator that return keys and group from inner
 
 def samller_than_3(x):
@@ -52,3 +52,17 @@ persons = [{'name': 'Rishabh', 'age': 25}, {'name': 'Radhika', 'age': 25},
 grp1 = groupby(persons, key=lambda x:x['age'])
 for key, value in grp1:
     print(key, list(value))
+'''
+
+from itertools import count, cycle, repeat
+
+for i in count(10):
+    print(i)
+    if i == 15:
+        break
+a = [1,2,3]
+# for i in cycle(a):    don not run, it runs for infinite times
+#     print(i)
+
+for i in repeat(1,7):
+    print(i)
