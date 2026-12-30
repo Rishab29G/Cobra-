@@ -15,7 +15,7 @@ a = [1,2,3]
 perm = permutations(a)      # Length of permuations can also be given as second argument  perm = permutations(a, 2) 
 print(list(perm))
 '''
-
+'''
 from itertools import combinations   # Will make all possible combination with specified length is given as argument
 a = [1,2,3,4]
 comb = combinations(a, 2)
@@ -24,3 +24,15 @@ from itertools import combinations_with_replacement # It also inculdes the numbe
 b = [1,2,3,4]
 comb_wr = combinations_with_replacement(b,2)
 print(list(comb_wr))
+'''
+
+from itertools import accumulate
+import operator
+a = [1,2,3,4,5,6]
+acc = accumulate(a)
+acc1 = accumulate(a, func=operator.mul)
+b = [1,2,6,72,4]
+acc2 = accumulate(b, func=max)
+print(list(acc))
+print(list(acc1))
+print(list(acc2))
