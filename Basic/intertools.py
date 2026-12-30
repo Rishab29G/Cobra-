@@ -25,7 +25,7 @@ b = [1,2,3,4]
 comb_wr = combinations_with_replacement(b,2)
 print(list(comb_wr))
 '''
-
+'''
 from itertools import accumulate
 import operator
 a = [1,2,3,4,5,6]
@@ -36,3 +36,19 @@ acc2 = accumulate(b, func=max)
 print(list(acc))
 print(list(acc1))
 print(list(acc2))
+'''
+
+from itertools import groupby # The group by functions make an iterator that return keys and group from inner
+
+def samller_than_3(x):
+    return x < 3
+a = [1,2,3,4]
+grp = groupby(a, key=samller_than_3)      # grp = groupby(a, key=lambda x:x<3 )
+for key, value in grp:
+    print(key, list(value))
+
+persons = [{'name': 'Rishabh', 'age': 25}, {'name': 'Radhika', 'age': 25}, 
+           {'name': 'Vanshita', 'age': 27}, {'name': 'Vishnu', 'age': 30}]
+grp1 = groupby(persons, key=lambda x:x['age'])
+for key, value in grp1:
+    print(key, list(value))
