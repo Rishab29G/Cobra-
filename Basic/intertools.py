@@ -10,3 +10,7 @@ prod = product(a,b, repeat = 2 )
 print(list(prod))
 '''
 
+from itertools import permutations
+a = [1,2,3]
+perm = permutations(a)      # Length of permuations can also be given as second argument  perm = permutations(a, 2) 
+print(list(perm))
